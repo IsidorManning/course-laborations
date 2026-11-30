@@ -19,17 +19,14 @@ def longest_run(digits, d):
       count = 0
   return longest
 
-# print(longest_run([1], 1))
-# print(longest_run([1, 1, 1, 1, 1], 1))
-# print(longest_run([1, 1, 1, 1, 1], 2))
-# print(longest_run([1, 1, 1, 1, 1, 2], 1))
-# print(longest_run([1, 1, 1, 1, 1, 2], 2))
-# print(longest_run([1, 1, 1, 1, 1, 2], 3))
-# print(longest_run([1, 1, 2, 2, 2, 1], 2))
+print(longest_run([1], 1))
+print(longest_run([1, 1, 1, 1, 1], 1))
+print(longest_run([1, 1, 1, 1, 1], 2))
+print(longest_run([1, 1, 1, 1, 1, 2], 1))
 
-# big_one = [2, 1, 1, 2, 3, 4, 1, 1, 1, 2, 2, 4, 5, 5, 5, 1, 1, 1, 1, 1, 5, 5, 1, 1, 1]
-# print("\n")
-# print(longest_run(big_one, 1))
+big_one = [2, 1, 1, 2, 3, 4, 1, 1, 1, 2, 2, 4, 5, 5, 5, 1, 1, 1, 1, 1, 5, 5, 1, 1, 1]
+print("\n")
+print(longest_run(big_one, 1))
 # print(longest_run(big_one, 2))
 # print(longest_run(big_one, 3))
 # print(longest_run(big_one, 4))
@@ -51,7 +48,7 @@ def run_counts(digits):
       result[count] += 1
       count = 1
 
-  # Add last count to results as well
+  # The loop records a run only when it ends, so the final run must be added here.
   while len(result) <= count:
     result.append(0)
   result[count] += 1
