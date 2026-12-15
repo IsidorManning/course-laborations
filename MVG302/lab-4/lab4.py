@@ -2,7 +2,7 @@ from pathlib import Path
 import numpy as np
 import matplotlib.pyplot as plt
 
-base_path = "MVG302/Lab4/data/"
+base_path = "./data/"
 
 # Step 1
 def read_measurements(filename):
@@ -104,4 +104,4 @@ axes[1].imshow(original)
 axes[1].set_title("Original image")
 
 plt.tight_layout()
-plt.show()
+plt.savefig("figure.png", dpi=300, bbox_inches="tight")

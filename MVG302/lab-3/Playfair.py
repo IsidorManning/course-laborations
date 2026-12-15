@@ -31,15 +31,11 @@ def playfair_matrix(key):
     # removes duplicate chars while preserving their order. Place the key's letters first,
     # followed by unused alphabet letters.
     for char in "".join(dict.fromkeys(key + alphabet)):
-        if col_i == 5:
-            col_i = 0
-        row_i += 1
-
-        if row_i == 5: 
-            break
-
         result[row_i][col_i] = char
         col_i += 1
+        if col_i == 5:
+            col_i = 0
+            row_i += 1
 
     return result
 
@@ -144,7 +140,7 @@ def decrypt_pair(pair, matrix):
         decrypted_pair[1] = matrix[row_1][col_0]
         decrypted_pair[0] = matrix[row_0][col_1]
 
-        return "".join(decrypted_pair)
+    return "".join(decrypted_pair)
 
 def decrypt_text(text, key):
     play_fair_matrix = playfair_matrix(into_key(key))

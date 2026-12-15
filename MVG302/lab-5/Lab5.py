@@ -151,7 +151,7 @@ def calculate():
         )
     )
     # Rita kastbanan
-    rita_kastbana(y0, v0, theta, max=(x_max, y_max))
+    rita_kastbana(y0, v0, theta)
 
 result_label = ttk.Label(root, text="")
 result_label.grid(
